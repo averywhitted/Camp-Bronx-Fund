@@ -1,0 +1,5 @@
+- November 
+- Either a journal (booklet for guests) or PowerPoint
+- Not sure if printed invites or emailed invites
+- Logo cluster slide for sponsors
+- 

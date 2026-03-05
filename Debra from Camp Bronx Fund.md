@@ -1,0 +1,6 @@
+- Julia had the Mailchimp credentials, Debra doesn’t know how to get in
+- A lot of names that don’t respond or open their messages
+- Need to remove people that aren’t useful to have
+- $45 a month for something they’re not really using 
+- needs to figure out how to log into Mail chimp  (work with Julia to do this)
+- Needs to hopefully get the list of recipients down to the number that you don’t have to pay for mail chimp
